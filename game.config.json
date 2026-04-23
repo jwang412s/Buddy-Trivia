@@ -1,0 +1,26 @@
+{
+  "pointsToWin": 2,
+
+  "questions": [
+    { "text": "What is my biggest pet peeve?", "category": "personality" },
+    { "text": "What was my favorite childhood TV show?", "category": "nostalgia" },
+    { "text": "What is my go-to comfort food?", "category": "food" },
+    { "text": "What is my dream vacation destination?", "category": "travel" },
+    { "text": "What am I most afraid of?", "category": "personality" },
+    { "text": "What is my favorite movie of all time?", "category": "entertainment" },
+    { "text": "What would I do with a million dollars?", "category": "hypothetical" },
+    { "text": "What is my most embarrassing moment?", "category": "stories" },
+    { "text": "What is my hidden talent?", "category": "personality" },
+    { "text": "What song do I sing in the shower?", "category": "entertainment" },
+    { "text": "What is my love language?", "category": "relationships" },
+    { "text": "What is my worst habit?", "category": "personality" },
+    { "text": "What did I want to be when I grew up?", "category": "nostalgia" },
+    { "text": "What is my favorite season and why?", "category": "preferences" },
+    { "text": "What is the most adventurous thing I have ever done?", "category": "stories" },
+    { "text": "What is my order at Starbucks?", "category": "food" },
+    { "text": "Who is my celebrity crush?", "category": "entertainment" },
+    { "text": "What is the last thing I Google searched?", "category": "funny" },
+    { "text": "What makes me cry every time?", "category": "personality" },
+    { "text": "What is my favorite way to spend a Sunday?", "category": "preferences" }
+  ]
+}

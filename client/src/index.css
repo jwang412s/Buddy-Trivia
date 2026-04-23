@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-6 py-3 rounded-xl font-semibold text-lg transition-all duration-200
+           active:scale-95 disabled:opacity-40 disabled:pointer-events-none;
+  }
+  .btn-primary {
+    @apply btn bg-brand-500 hover:bg-brand-600 text-white shadow-lg shadow-brand-500/25;
+  }
+  .btn-success {
+    @apply btn bg-emerald-500 hover:bg-emerald-600 text-white shadow-lg shadow-emerald-500/25;
+  }
+  .btn-danger {
+    @apply btn bg-red-500 hover:bg-red-600 text-white shadow-lg shadow-red-500/25;
+  }
+  .btn-ghost {
+    @apply btn bg-white/10 hover:bg-white/20 text-white;
+  }
+  .card {
+    @apply bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6;
+  }
+  .input {
+    @apply w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20
+           text-white placeholder-white/40 text-lg
+           focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent;
+  }
+}
